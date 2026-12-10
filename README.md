@@ -1,33 +1,6 @@
 # 👋 Hi, I'm Muiz Ajiboye
 
 Data & Business Analyst based in **Lisbon, Portugal** and **Dublin, Ireland**. I'm passionate about **data quality**, **automation**, and **Power BI storytelling**.
-My Codex Skills interface currently displays GStack, five Microsoft Fabric skills and several general skills.
-
-However, your previous installation report stated that MStack, PStack, Karpathy, Superpowers and OpenAI Data Analytics were also installed.
-
-Investigate this discrepancy.
-
-For each installed repository, provide:
-
-* Plugin name and version.
-* Marketplace source.
-* Installation directory.
-* Enabled or disabled status.
-* All available skill names.
-* Whether the current Codex session can discover and invoke those skills.
-* Whether the plugin should appear in the Skills interface or a separate plugin interface.
-* Any missing dependencies, registration errors or trust requirements.
-
-Also verify:
-
-* Power BI Modeling MCP connectivity in read-only mode.
-* Global AGENTS.md configuration.
-* Automatic skill selection.
-* Global availability across projects.
-
-Inspect the actual configuration files and installation directories rather than relying on previous installation reports.
-
-Resolve any registration issues using supported methods, subject to approval. Do not duplicate working installations or bypass security restrictions.
 ---
 
 ## 💫 About Me
