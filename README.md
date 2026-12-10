@@ -1,7 +1,43 @@
 # 👋 Hi, I'm Muiz Ajiboye
 
 Data & Business Analyst based in **Lisbon, Portugal** and **Dublin, Ireland**. I'm passionate about **data quality**, **automation**, and **Power BI storytelling**.
+I approve the proposed installation plan, subject to existing IT, security and software installation policies.
 
+Before proceeding, also assess the following repositories:
+
+* https://github.com/ai-native-engineer/astack
+* https://github.com/obra/superpowers
+* https://github.com/anthropics/skills
+* https://github.com/addyosmani/agent-skills
+* https://github.com/upstash/context7
+* https://github.com/oraios/serena
+* https://github.com/microsoft/playwright-mcp
+* https://github.com/github/github-mcp-server
+* https://github.com/microsoft/markitdown
+
+Explain which provide unique capabilities, which are redundant and which should be installed.
+
+Retain existing working installations and back up all configurations before making changes.
+
+Ensure the global AGENTS.md includes:
+
+* Automatic selection of relevant skills.
+* Intelligent routing between installed plugins.
+* Clear precedence for overlapping skills.
+* Multi-agent workflows where appropriate.
+* Microsoft Fabric and Power BI best practices.
+* Automated data quality checks.
+* Testing, debugging and independent verification.
+* Context and token optimisation.
+* Enterprise security and governance.
+
+Make compatible skills available globally across existing and future projects.
+
+Present the Power BI Modeling MCP EULA for my review before acceptance or enabling access.
+
+Request the necessary system permissions through the standard approval mechanism. Do not bypass sandbox or corporate security restrictions.
+
+After installation, run comprehensive verification using synthetic data and provide a complete inventory of all installed, enabled and functioning plugins, skills and MCP servers.
 ---
 
 ## 💫 About Me
